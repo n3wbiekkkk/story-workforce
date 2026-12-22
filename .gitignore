@@ -1,0 +1,15 @@
+Studio/
+stories/
+series/
+*.py[cod]
+__pycache__/
+.venv/
+.env*
+.DS_Store
+Thumbs.db
+*.zip
+*.mp4
+*.wav
+*.mp3
+*.pem
+*.key

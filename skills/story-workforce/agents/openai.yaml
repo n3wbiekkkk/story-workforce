@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Workforce • ทีมผลิตทุกเรื่อง"
+  short_description: "เริ่มเรื่องใหม่ แบ่งหน้าที่ ติดตามงานและส่งต่อจนจบ"
+  default_prompt: "ใช้ $story-workforce เริ่มเรื่องใหม่ตามมาตรฐานช่อง แยกงานจากเรื่องเก่า แล้วทำตามเป้าหมายที่ฉันขอ"
